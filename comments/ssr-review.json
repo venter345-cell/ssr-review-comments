@@ -1,4 +1,31 @@
 {
  "topic": "ssr-review-jqlkmwyrncowd9n2n750",
- "events": []
+ "events": [
+  {
+   "type": "comment",
+   "id": "mxneaaq235ranc",
+   "src": "site-preview",
+   "page": "/",
+   "path": "#main>0.2.1",
+   "rx": 0.6252,
+   "ry": 0.2769,
+   "px": 0.3472,
+   "py": 0.0259,
+   "dev": "desktop 1440px",
+   "author": "Reviewer",
+   "ts": 1797260145466,
+   "text": "Pipeline test, please ignore",
+   "where": "Review site /, Solar racking built into the roof, not sitting on : \"Solar racking built into the roof, not sitting on it.\"",
+   "_ntfy": "F5am4elio9Ht",
+   "_time": 1797260145
+  },
+  {
+   "type": "delete",
+   "id": "mxneaaq235ranc",
+   "ts": 1797260161866,
+   "_ntfy": "x2ksHniSgYoD",
+   "_time": 1797260161
+  }
+ ],
+ "updated": 1797260174
 }
